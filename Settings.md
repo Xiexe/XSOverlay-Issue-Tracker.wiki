@@ -7,7 +7,7 @@ Settings are saved as a json file located at `C:\Users\[YOURUSERNAMEHERE]\AppDat
 > Allows overlays to be curved. Due to SteamVR / OpenVR implementation limitations, overlays will only be curved when within a threshold in front of you, similar to Oculus Dash. Curvature will not work on overlays that are attached to devices. Curvature will not work if "Aim Movement" is turned off.
 
 #### Auto-Recenter
-> Recenters windows to be in the same relative position and rotation automatically when opening [Layout Mode](https://github.com/Xiexe/XSOverlayDocumentation/wiki/Getting-Started#layout-mode). I.E. Window is in front of you. You turn around 180 degrees. You open [Layout Mode](https://github.com/Xiexe/XSOverlayDocumentation/wiki/Getting-Started#layout-mode). Auto-Recenter will move the window to be back in front of you. Hitting the Recenter button on the toolbar will do the same thing, but manually.
+> Re-centers windows to be in the same relative position and rotation automatically when opening [Layout Mode](https://github.com/Xiexe/XSOverlay-Issue-Tracker/wiki/Getting-Started#layout-mode). I.E. Window is in front of you. You turn around 180 degrees. You open [Layout Mode](https://github.com/Xiexe/XSOverlay-Issue-Tracker/wiki/Getting-Started#layout-mode). Auto-Recenter will move the window to be back in front of you. Hitting the Recenter button on the toolbar will do the same thing, but manually.
 
 #### Invert Scale Direction
 > Inverts the forward/back direction to move your hand to scale a window up or down.
@@ -67,7 +67,7 @@ Settings are saved as a json file located at `C:\Users\[YOURUSERNAMEHERE]\AppDat
 > Controls the global haptic feedback strength for things like hovering over buttons.
 
 #### Toolbar Location
-> Changes the location of the [Layout Mode](https://github.com/Xiexe/XSOverlayDocumentation/wiki/Getting-Started#layout-mode) toolbar.
+> Changes the location of the [Layout Mode](https://github.com/Xiexe/XSOverlay-Issue-Tracker/wiki/Getting-Started#layout-mode) toolbar.
 
 ***
 ## _Wrist_
@@ -109,14 +109,14 @@ Settings are saved as a json file located at `C:\Users\[YOURUSERNAMEHERE]\AppDat
 > Holds options that may be removed in the future due to SteamVR, or that may be unstable. Use at your own risk.
 
 #### Input Blocking
-> Allows XSOverlay to take control over input, and stop it from going to the background application. This will only occur if [Layout Mode](https://github.com/Xiexe/XSOverlayDocumentation/wiki/Getting-Started#layout-mode) is open. You will regain control over the scene application upon closing [Layout Mode](https://github.com/Xiexe/XSOverlayDocumentation/wiki/Getting-Started#layout-mode).
+> Allows XSOverlay to take control over input, and stop it from going to the background application. This will only occur if [Layout Mode](https://github.com/Xiexe/XSOverlay-Issue-Tracker/wiki/Getting-Started#layout-mode) is open. You will regain control over the scene application upon closing [Layout Mode](https://github.com/Xiexe/XSOverlay-Issue-Tracker/wiki/Getting-Started#layout-mode).
 
 #### Force High Quality Overlays
-> Tricks SteamVRs GPU Detection in order to force a higher compositor render resolution. This will make overlays higher resolution, but will increase GPU usage on weaker GPUs. You will need to restart SteamVR in order for this to take effect once it's been turned on.
+> Tricks SteamVR's GPU Detection in order to force a higher compositor render resolution. This will make overlays higher resolution, but will increase GPU usage on weaker GPUs. You will need to restart SteamVR in order for this to take effect once it's been turned on.
 
 ***
 ## _Easter Eggs_
-> Holds easter egg toggles, if they've been unlocked.
+> Holds Easter egg toggles, if they've been unlocked.
 
 ***
 ## _Support_
